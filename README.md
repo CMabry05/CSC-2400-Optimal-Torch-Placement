@@ -45,7 +45,7 @@ _Explain the algorithm. What algorithm did you choose for the third choice, and 
 
 _This is what I have been doing...I'm sure it has been different for everyone._
 
-VSC Terminal:\
+VSC Terminal:
 * py Driver.py test1.txt 
 * py brute_force.py test2.txt
 
