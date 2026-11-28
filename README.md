@@ -10,43 +10,44 @@ Given a Minecraft cave, place torches so that every open cell is lit, using as l
 
 **Collin Mabry:**
 
-Created the GitHub REPO and shared access 
-Created and tested the Genetic Algorithm 
-Completed portions of the presentation and read-me 
+* Created the GitHub REPO and shared access 
+* Created and tested the Genetic Algorithm 
+* Completed portions of the presentation and read-me 
 
 **Gillian McCallister:**
 
-Created and tested the Driver file 
-Created and tested the Brute-Force Algorithm 
-Completed portions of the presentation and read-me 
+* Created and tested the Driver file 
+* Created and tested the Brute-Force Algorithm 
+* Completed portions of the presentation and read-me 
 
 **Lucas Morgan:**
 
-Created and tested the Greedy Algorithm 
-Completed portions of the presentation and read-me 
-**(MAYBE!!)** Implemented the entire project into Minecraft 
+* Created and tested the Greedy Algorithm 
+* Completed portions of the presentation and read-me 
+* **(MAYBE!!)** Implemented the entire project into Minecraft 
 
 ### Algorithms
 
 #### Brute Force
 
-**Explain the algorithm. How does it systematically explore possible solutions?**
-
+_Explain the algorithm. How does it systematically explore possible solutions?_\
 Brute force finds the optimal solution by running through every possible set of torch placements, stopping at the first set that lights the whole cave. Systematically, it explores in two layers: torch count and position. The outer layer checks all sets of one torch, two torches, and so on. The inner layer lists the chosen cells within one size, stepping through them in order. 
 
 #### Genetic Algorithm
 
-**Explain the algorithm. How are the candidate solutions represented and evolved?**
+_Explain the algorithm. How are the candidate solutions represented and evolved?_
 
 #### Greedy Algorithm
 
-**Explain the algorithm. What algorithm did you choose for the third choice, and how does it work in your problem?**
+_Explain the algorithm. What algorithm did you choose for the third choice, and how does it work in your problem?_
 
 ### Building and Running
 
-**This is what I have been doing...I'm sure it has been different for everyone.** 
+_This is what I have been doing...I'm sure it has been different for everyone._
 
-VSC Terminal: "py Driver.py test1.txt", "py brute_force.py test2.tx", etc.
+VSC Terminal:\
+* py Driver.py test1.txt 
+* py brute_force.py test2.txt
 
 ### Example Input and Output
 
