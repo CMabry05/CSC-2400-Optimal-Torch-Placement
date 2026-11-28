@@ -12,11 +12,19 @@
 
 """
 
+# Imports
+import sys
+from brute_force import brute_force, load_grid
+from torches import place_torches
+
 # Main function
 def main():
 
     # Welcome output 
     print("\nWelcome to Optimal Torch Placement!\n")
+
+    # Load the cave once for reuse 
+    grid = load_grid(sys.argv[1])
 
     # User input variable 
     user_input = 0
@@ -51,39 +59,64 @@ def main():
         # Switch statement 
         match user_input:
 
+            # Brute Force Algorithm
             case 1:
 
-                # Brute Force Algorithm
-                # Code here...
-                    # Calls brute force function to return an int and a matrix
-                    # Sets them to named values
-                    # Returns the info to the user 
-                print("\ntest - 1\n")
+                # Calls function, sets values 
+                torches, operations = brute_force(grid)
+                count = len(torches)
+                matrix = place_torches(grid, torches)
 
+                # Prints results 
+                print("\n")
+                print("Torches:", count)
+                print("Operations:", operations)
+                print("Cave Visual:")
+                for row in matrix:
+                    print (*row)
+                print()
+
+            # Greedy Algorithm
             case 2:
 
-                # Greedy Algorithm
                 # Code here...
                     # Calls greedy function to return an int and a matrix
                     # Sets them to named values
                     # Returns the info to the user 
                 print("\ntest - 2\n")
 
+            # Genetic Algorithm
             case 3:
 
-                # Genetic Algorithm
                 # Code here...
                     # Calls genetic function to return an int and a matrix
                     # Sets them to named values
                     # Returns the info to the user 
                 print("\ntest - 3\n")
 
+            # Comparison Algorithm
             case 4:
+
+                # Calls brute force function, sets values 
+                torches, operations = brute_force(grid)
+                count = len(torches)
+                matrix = place_torches(grid, torches)
+
+                """
+
+                # Calls greedy function, sets values 
+                torches, operations = greedy(grid)
+                count = len(torches)
+                matrix = place_torches(grid, torches)
+
+                # Calls genetic function, sets values 
+                torches, operations = genetic(grid)
+                count = len(torches)
+                matrix = place_torches(grid, torches)
                 
-                # Combination Algorithm
+                """
+
                 # Code here...
-                    # Calls all functions to return an int and a matrix
-                    # Sets them to named values
                     # Compares ints to find the smallest value
                     # Returns the optimal result to the user 
                 print("\ntest - 4\n")
