@@ -1,3 +1,16 @@
+"""
+
+    Filename: torches.py
+
+    Purpose: This file contains the rules for torches and how they work. This allows us to pull
+    functions to use on our algorithms, without having to worry about the torch mechanics.
+    This was written using Claude.AI, since it does not involve our actual algorithms and
+    we needed functioning torches for our proposed problem.
+
+    Authors: Claude.AI
+
+"""
+
 UNLIT, TORCH, LIT, WALL = '0', 'T', '1', 'x'
 
 TORCH_LEVEL = 7

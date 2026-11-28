@@ -8,6 +8,8 @@
     a matrix, the int being the optimal decision of the least amount of torches, and
     the matrix being a visual of the placed torches in the cave system. 
 
+    Authors: Gillian, Lucas, Collin 
+
 """
 
 # Main function
