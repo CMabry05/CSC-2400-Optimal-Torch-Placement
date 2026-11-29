@@ -52,11 +52,11 @@ VSC Terminal:
 
 Input: test2.txt
 
-000000000000
-000000000000
-0000xxxx0000
-0000x00x0000
-0000x00x0000
+000000000000\
+000000000000\
+0000xxxx0000\
+0000x00x0000\
+0000x00x0000\
 000000000000
 
 Output (specifically after selecting compare):
@@ -65,11 +65,11 @@ Best Algorithm: Greedy\
 Torches: 3\
 Operations: 250\
 Cave Visual:\
-1 1 1 1 1 1 1 1 1 1 1 1
-1 1 1 T 1 1 1 1 1 1 1 1
-1 1 1 1 x x x x 1 1 1 1
-1 1 1 1 x 1 1 x 1 1 1 1
-1 1 1 1 x 1 1 x 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1\
+1 1 1 T 1 1 1 1 1 1 1 1\
+1 1 1 1 x x x x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
 1 1 1 1 1 1 T 1 1 1 T 1
 
 ### Experimental Results
