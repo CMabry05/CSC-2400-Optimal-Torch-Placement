@@ -15,9 +15,9 @@
 # Imports
 import sys
 import time
-from brute_force import brute_force, load_grid
-from greedy import greedy, load_grid
-from GeneticAlgorithm import genetic_algorithm
+from src.brute_force import brute_force, load_grid
+from src.greedy import greedy, load_grid
+from src.GeneticAlgorithm import genetic_algorithm
 from torches import place_torches
 
 # Compare function for case 4
