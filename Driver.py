@@ -14,6 +14,7 @@
 
 # Imports
 import sys
+import time
 from brute_force import brute_force, load_grid
 from greedy import greedy, load_grid
 from GeneticAlgorithm import genetic_algorithm
@@ -86,13 +87,16 @@ def main():
             case 1:
 
                 # Calls function, sets values 
+                start = time.perf_counter()
                 torches, operations = brute_force(grid)
+                runtime = time.perf_counter() - start
                 count = len(torches)
                 matrix = place_torches(grid, torches)
 
                 # Prints results 
                 print("\n")
                 print("Torches:", count)
+                print("Runtime:", runtime)
                 print("Operations:", operations)
                 print("Cave Visual:")
                 for row in matrix:
@@ -103,13 +107,16 @@ def main():
             case 2:
 
                 #Calls the function and sets values
+                start = time.perf_counter()
                 greedy_torches, greedy_operations = greedy(grid)
+                runtime = time.perf_counter() - start
                 count = len(greedy_torches)
                 greedy_matrix = place_torches(grid, greedy_torches)
 
                 # Prints results 
                 print("\n")
                 print("Torches:", count)
+                print("Runtime:", runtime)
                 print("Operations:", greedy_operations)
                 print("Cave Visual:")
                 for row in greedy_matrix:
@@ -120,13 +127,16 @@ def main():
             case 3:
 
                 # Calls function, sets values 
+                start = time.perf_counter()
                 torches, score, history, operations = genetic_algorithm(grid, 200)
+                runtime = time.perf_counter() - start
                 count = len(torches)
                 matrix = place_torches(grid, torches)
 
                 # Prints results 
                 print("\n")
                 print("Torches:", count)
+                print("Runtime:", runtime)
                 print("Operations:", operations)
                 print("Fitness Score of Best Solution:", score)
                 print("Generation History:")
@@ -146,15 +156,19 @@ def main():
                 operations_list = []
                 matrices = []
 
-                # Calls brute force function, sets values 
+                # Calls brute force function, sets values
+                start = time.perf_counter() 
                 torches, operations = brute_force(grid)
+                runtime = time.perf_counter() - start
                 names.append("Brute Force")
                 counts.append(len(torches))
                 operations_list.append(operations)
                 matrices.append(place_torches(grid, torches))
 
                 # Calls genetic function, sets values 
+                start = time.perf_counter() 
                 gen_torches, gen_score, gen_history, gen_operations = genetic_algorithm(grid, 200, generations=100)
+                gen_runtime = time.perf_counter() - start
                 gen_count = len(gen_torches)
                 gen_matrix = place_torches(grid, gen_torches)
 
@@ -165,7 +179,9 @@ def main():
                     matrices.append(gen_matrix)
 
                 # Calls greedy function, sets values 
+                start = time.perf_counter()
                 greedy_torches, greedy_operations = greedy(grid)
+                greedy_runtime = time.perf_counter() - start
                 names.append("Greedy")
                 counts.append(len(greedy_torches))
                 operations_list.append(greedy_operations)
