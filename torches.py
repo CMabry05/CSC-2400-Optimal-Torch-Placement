@@ -16,14 +16,14 @@ UNLIT, TORCH, LIT, WALL = '0', 'T', '1', 'x'
 TORCH_LEVEL = 7
 TORCH_REACH = TORCH_LEVEL - 1
 
-def place_torches(matrix, torches):
+def place_torches(grid, torches):
     """
     matrix:  2D list, 0 = empty
     torches: list of (row, col) positions
     radius:  how far the light reaches (a torch gives light 14, so 13 cells)
     Returns a new matrix with torches = 1 and lit cells = 2.
     """
-    m = [list(row) for row in matrix]
+    m = [list(row) for row in grid]
     h, w = len(m), len(m[0])
 
     torches = [(r, c) for r, c in torches if 0 <= r < h and 0 <= c < w and m[r][c] != WALL]
