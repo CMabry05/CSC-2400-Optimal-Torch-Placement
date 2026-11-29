@@ -36,6 +36,7 @@ Brute force finds the optimal solution by running through every possible set of 
 #### Genetic Algorithm
 
 _Explain the algorithm. How are the candidate solutions represented and evolved?_
+The genetic algorithm creates a given number of initial matricies, then merges and mutates them in order to create optimal ones. In order to run as efficiently as possible candidate solutions are stored using only their torch locations as tuples (x, y). The fitness function builds the matrices using the starting matrix and the torch placements and adds score for every dark tile and torch in the matrix. The function is weighed so that one dark spot adds more than any number of torches, which ensures that solutions that are not fully lit are rated poorly. In this algorithm the lower the score is the better, as we are trying to find a solution that uses the minimum number of torches. To merge solutions we take the torch list from both and compare them. If they both have a torch on the same location that is an indicator that it is working well, so we keep it and move on. Otherwise torches are split between two newly created children at random. These child matrices have a chance to be mutated, which will randomly add, remove, or move a torch. This process is repeated until the new generation has the same number of solutions as the original population. Finally we do this all again for a given number of generations until we have our best solution as rated by the fitness score.
 
 #### Greedy Algorithm
 

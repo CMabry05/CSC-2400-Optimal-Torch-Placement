@@ -107,7 +107,7 @@ def merge(torch1, torch2):
             temp.append(i)
 
     # Do the same for torch 2, except similar torches are already found
-    if i in torch2:
+    for i in torch2:
         if i not in torch1:
             temp.append(i)
 
@@ -181,7 +181,7 @@ def genetic_algorithm(matrix, pop_size):
 
     # Numbers to alter the accuracy and settings of the algorithm
     weight = 1
-    generations = 3
+    generations = 100
     evaluations = 0
     crossover_rate = 0.8
     mutation_rate = 0.05

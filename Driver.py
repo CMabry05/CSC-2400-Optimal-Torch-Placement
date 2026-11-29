@@ -15,6 +15,7 @@
 # Imports
 import sys
 from brute_force import brute_force, load_grid
+from GeneticAlgorithm import genetic_algorithm
 from torches import place_torches
 
 # Main function
@@ -88,11 +89,23 @@ def main():
             # Genetic Algorithm
             case 3:
 
-                # Code here...
-                    # Calls genetic function to return an int and a matrix
-                    # Sets them to named values
-                    # Returns the info to the user 
-                print("\ntest - 3\n")
+                # Calls function, sets values 
+                torches, score, history, operations = genetic_algorithm(grid, 200)
+                count = len(torches)
+                matrix = place_torches(grid, torches)
+
+                # Prints results 
+                print("\n")
+                print("Torches:", count)
+                print("Operations:", operations)
+                print("Fitness Score of best solution:", score)
+                print("Generation History:")
+                for i in history:
+                    print(i)
+                print("Cave Visual:")
+                for row in matrix:
+                    print (*row)
+                print()
 
             # Comparison Algorithm
             case 4:
@@ -102,12 +115,14 @@ def main():
                 count = len(torches)
                 matrix = place_torches(grid, torches)
 
-                """
 
                 # Calls greedy function, sets values 
-                torches, operations = greedy(grid)
-                count = len(torches)
-                matrix = place_torches(grid, torches)
+                # Calls genetic function, sets values 
+                gen_torches, gen_score, gen_history, gen_operations = genetic_algorithm(grid, 200, generations=100)
+                gen_count = len(gen_torches)
+                gen_matrix = place_torches(grid, gen_torches)
+
+                """
 
                 # Calls genetic function, sets values 
                 torches, operations = genetic(grid)
