@@ -181,8 +181,8 @@ def genetic_algorithm(matrix, pop_size):
 
     # Numbers to alter the accuracy and settings of the algorithm
     weight = 1
-    generations = 100
     evaluations = 0
+    generations = 50
     crossover_rate = 0.8
     mutation_rate = 0.05
     selection_size = 3
