@@ -92,7 +92,7 @@ def main():
 
                 # Prints results 
                 print("\n")
-                print("Torches:", torches)
+                print("Torches:", count)
                 print("Operations:", operations)
                 print("Cave Visual:")
                 for row in matrix:
@@ -103,8 +103,7 @@ def main():
             case 2:
 
                 #Calls the function and sets values
-                greedy_torches = greedy(grid)
-                greedy_operations = 1
+                greedy_torches, greedy_operations = greedy(grid)
                 count = len(greedy_torches)
                 greedy_matrix = place_torches(grid, greedy_torches)
 
@@ -116,11 +115,6 @@ def main():
                 for row in greedy_matrix:
                     print (*row)
                 print()
-                # Code here...
-                    # Calls greedy function to return an int and a matrix
-                    # Sets them to named values
-                    # Returns the info to the user 
-                print("\ntest - 2\n")
 
             # Genetic Algorithm
             case 3:
@@ -170,14 +164,12 @@ def main():
                     operations_list.append(gen_operations)
                     matrices.append(gen_matrix)
 
-                """
-
                 # Calls greedy function, sets values 
-                torches, operations = greedy(grid)
-                count = len(torches)
-                matrix = place_torches(grid, torches)
-                
-                """
+                greedy_torches, greedy_operations = greedy(grid)
+                names.append("Greedy")
+                counts.append(len(greedy_torches))
+                operations_list.append(greedy_operations)
+                matrices.append(place_torches(grid, greedy_torches))
 
                 # Display the best
                 best = compare_function(counts, operations_list) 

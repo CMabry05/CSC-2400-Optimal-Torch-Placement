@@ -28,6 +28,7 @@ def greedy(grid):
     numTorches = 0
     lastPlacement = None
     torchPlacement = []
+    operations = 0
 
     #Select an optimal placement, places a torch and then finds the next most optimal placement
     while True:
@@ -36,6 +37,7 @@ def greedy(grid):
 
         #Loops through possible torch placements finding the optimal placement and placing a torch in the grid
         for placement, area in possiblePlacement.items():
+            operations += 1
             areaLit = 0
 
             #Counts how much area a torch placement would light
@@ -74,10 +76,7 @@ def greedy(grid):
         #Removes the placed torch from possible placements
         del possiblePlacement[optimalPlacement]
 
-    return torchPlacement
-   
-
-
+    return torchPlacement, operations
 
 if __name__ == "__main__":
     # Creates the grid 
