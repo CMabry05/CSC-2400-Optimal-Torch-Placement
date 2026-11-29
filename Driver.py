@@ -18,6 +18,27 @@ from brute_force import brute_force, load_grid
 from GeneticAlgorithm import genetic_algorithm
 from torches import place_torches
 
+# Compare function for case 4
+def compare_function(counts, operations):
+
+    # Assume first algorithm is best 
+    best = 0
+
+    # Compare all algorithms against eachother 
+    for i in range(1, len(counts)):
+
+        # Instance where fewer torches in the final solution
+        if counts[i] < counts[best]:
+            best = i
+
+        # Instance where torches are the same, so must compare operations 
+        elif counts[i] == counts[best]:
+            if operations[i] == counts[best]:
+                best = i
+
+    # Return the best 
+    return best
+
 # Main function
 def main():
 
@@ -98,7 +119,7 @@ def main():
                 print("\n")
                 print("Torches:", count)
                 print("Operations:", operations)
-                print("Fitness Score of best solution:", score)
+                print("Fitness Score of Best Solution:", score)
                 print("Generation History:")
                 for i in history:
                     print(i)
@@ -110,31 +131,51 @@ def main():
             # Comparison Algorithm
             case 4:
 
+                # One entry per algorithm
+                names = []
+                counts = []
+                operations_list = []
+                matrices = []
+
                 # Calls brute force function, sets values 
                 torches, operations = brute_force(grid)
-                count = len(torches)
-                matrix = place_torches(grid, torches)
+                names.append("Brute Force")
+                counts.append(len(torches))
+                operations_list.append(operations)
+                matrices.append(place_torches(grid, torches))
 
-
-                # Calls greedy function, sets values 
                 # Calls genetic function, sets values 
                 gen_torches, gen_score, gen_history, gen_operations = genetic_algorithm(grid, 200, generations=100)
                 gen_count = len(gen_torches)
                 gen_matrix = place_torches(grid, gen_torches)
 
+                if not any('0' in row for row in gen_matrix): # Filters not fully lit solutions 
+                    names.append("Genetic")
+                    counts.append(len(gen_torches))
+                    operations_list.append(gen_operations)
+                    matrices.append(gen_matrix)
+
                 """
 
-                # Calls genetic function, sets values 
-                torches, operations = genetic(grid)
+                # Calls greedy function, sets values 
+                torches, operations = greedy(grid)
                 count = len(torches)
                 matrix = place_torches(grid, torches)
                 
                 """
 
-                # Code here...
-                    # Compares ints to find the smallest value
-                    # Returns the optimal result to the user 
-                print("\ntest - 4\n")
+                # Display the best
+                best = compare_function(counts, operations_list) 
+
+                # Print results
+                print("\n")
+                print("Best Algorithm:", names[best])
+                print("Torches:", counts[best])
+                print("Operations:", operations_list[best])
+                print("Cave Visual:")
+                for row in matrices[best]:
+                    print(*row)
+                print()
 
             case _:
 
