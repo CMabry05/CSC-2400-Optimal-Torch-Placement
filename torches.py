@@ -7,7 +7,7 @@
     This was written using Claude.AI, since it does not involve our actual algorithms and
     we needed functioning torches for our proposed problem.
 
-    Authors: Claude.AI
+    Author: Claude.AI
 
 """
 
