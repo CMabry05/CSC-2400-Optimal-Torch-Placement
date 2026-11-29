@@ -61,10 +61,10 @@ Input: test2.txt
 
 Output (specifically after selecting compare):
 
-Best Algorithm: Greedy/
-Torches: 3/
-Operations: 250/
-Cave Visual:/
+Best Algorithm: Greedy\
+Torches: 3\
+Operations: 250\
+Cave Visual:\
 1 1 1 1 1 1 1 1 1 1 1 1
 1 1 1 T 1 1 1 1 1 1 1 1
 1 1 1 1 x x x x 1 1 1 1
