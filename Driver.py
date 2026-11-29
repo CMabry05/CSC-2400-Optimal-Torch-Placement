@@ -15,6 +15,7 @@
 # Imports
 import sys
 from brute_force import brute_force, load_grid
+from greedy import greedy, load_grid
 from torches import place_torches
 
 # Main function
@@ -69,7 +70,7 @@ def main():
 
                 # Prints results 
                 print("\n")
-                print("Torches:", count)
+                print("Torches:", torches)
                 print("Operations:", operations)
                 print("Cave Visual:")
                 for row in matrix:
@@ -79,6 +80,20 @@ def main():
             # Greedy Algorithm
             case 2:
 
+                #Calls the function and sets values
+                greedy_torches = greedy(grid)
+                greedy_operations = 1
+                count = len(greedy_torches)
+                greedy_matrix = place_torches(grid, greedy_torches)
+
+                # Prints results 
+                print("\n")
+                print("Torches:", count)
+                print("Operations:", greedy_operations)
+                print("Cave Visual:")
+                for row in greedy_matrix:
+                    print (*row)
+                print()
                 # Code here...
                     # Calls greedy function to return an int and a matrix
                     # Sets them to named values
