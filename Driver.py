@@ -34,7 +34,7 @@ def compare_function(counts, operations):
 
         # Instance where torches are the same, so must compare operations 
         elif counts[i] == counts[best]:
-            if operations[i] == counts[best]:
+            if operations[i] < operations[best]:
                 best = i
 
     # Return the best 
@@ -154,7 +154,7 @@ def main():
                 matrices.append(place_torches(grid, torches))
 
                 # Calls genetic function, sets values 
-                gen_torches, gen_score, gen_history, gen_operations = genetic_algorithm(grid, 200, generations=100)
+                gen_torches, gen_score, gen_history, gen_operations = genetic_algorithm(grid, 200)
                 gen_count = len(gen_torches)
                 gen_matrix = place_torches(grid, gen_torches)
 
@@ -170,6 +170,9 @@ def main():
                 counts.append(len(greedy_torches))
                 operations_list.append(greedy_operations)
                 matrices.append(place_torches(grid, greedy_torches))
+
+                # TEST
+                print(names, counts, operations_list)
 
                 # Display the best
                 best = compare_function(counts, operations_list) 
