@@ -8,7 +8,7 @@
     An optimal solution is one with no unlit spaces that uses the minimum amount of torches
 """
 
-from Testing_Code import torches
+import torches
 import random
 
 random.seed(100)
