@@ -44,15 +44,36 @@ _Explain the algorithm. What algorithm did you choose for the third choice, and 
 
 ### Building and Running
 
-_This is what I have been doing...I'm sure it has been different for everyone._
-
 VSC Terminal:
 * py Driver.py test1.txt 
-* py brute_force.py test2.txt
 
 ### Example Input and Output
 
+Input: test2.txt
+
+000000000000\
+000000000000\
+0000xxxx0000\
+0000x00x0000\
+0000x00x0000\
+000000000000
+
+Output (specifically after selecting compare):
+
+Best Algorithm: Greedy\
+Torches: 3\
+Operations: 250\
+Cave Visual:\
+1 1 1 1 1 1 1 1 1 1 1 1\
+1 1 1 T 1 1 1 1 1 1 1 1\
+1 1 1 1 x x x x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
+1 1 1 1 1 1 T 1 1 1 T 1
+
 ### Experimental Results
+
+We evaluate the algorithms with torch count, operations, and run time. We compare the torch count first by least amount of torches, and if those end up being the same results, we then compare operations by the least amount. By doing this, we find the best solution for placing torches in an empty cave. 
 
 ### Generative AI Statement:
 

@@ -187,9 +187,6 @@ def main():
                 operations_list.append(greedy_operations)
                 matrices.append(place_torches(grid, greedy_torches))
 
-                # TEST
-                print(names, counts, operations_list)
-
                 # Display the best
                 best = compare_function(counts, operations_list) 
 
