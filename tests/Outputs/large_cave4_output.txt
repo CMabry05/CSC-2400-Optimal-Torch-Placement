@@ -1,0 +1,40 @@
+Best Algorithm: Genetic
+Torches: 31
+Runtime: 30.728452400071546
+Operations: 10100
+Cave Visual:
+x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x
+x x x x x x 1 x 1 x 1 x x x x 1 x 1 x x x x x 1 1 1 x x x x x x x x x
+x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 T 1 1 x 1 1 1 1 1 x x x x 1 1 x x x
+x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x 1 1 1 1 x x
+x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 T x x x T 1 1 x x x
+x x x x 1 1 1 1 1 1 1 1 1 1 1 1 T 1 1 1 x x x T 1 1 1 x 1 1 1 1 1 x x
+x x x x 1 T 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 x 1 1 1 1 1 x x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x 1 1 x x x x T 1 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x T 1 1 1 1 1 1 1 x 1 1 1 x x
+x T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 x x x x x x 1 x 1 1 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 T 1 1 x 1 x 1 1 T 1 x 1 x 1 1 1 x x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 1 x 1 x 1 x 1 1 1 x x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 x 1 x x 1 x T 1 1 x x x x
+x x 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 x 1 1 1 T x 1 x 1 x x x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x 1 x x x x x x 1 x x x x x x
+x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 x 1 1 1 T 1 1 1 1 x 1 1 x x x
+x x 1 1 1 1 1 1 1 1 1 T 1 1 1 1 x x x 1 x x x x 1 1 x x x x 1 1 x x x
+x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 x x x 1 1 T 1 1 1 x x 1 1 1 1 T 1 1 1 x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x
+x x 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x
+x x 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 T 1 1 1 1 1 1 1 1 1 1 x x x x x x
+x x 1 1 1 1 1 1 1 x x 1 1 1 1 1 1 1 1 1 1 x x x 1 1 1 1 1 x x x x x x
+x x 1 1 1 1 1 1 x 1 x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 T T 1 1 1 1 1 x x x x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x
+x x 1 1 1 1 1 1 1 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x x
+x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x
+x x 1 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 1 1 1 1 1 1 1 1 1 1 x x x
+x x x 1 1 1 1 1 1 1 1 1 1 1 1 T 1 1 1 x x x 1 1 1 1 1 1 1 1 1 1 1 1 x
+x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x 1 1 1 1 1 1 1 1 1 1 x x
+x x x x x T 1 1 1 1 1 1 1 1 1 1 1 1 x x x x 1 1 1 1 T 1 1 T 1 1 1 1 x
+x x x x x x 1 1 1 1 1 1 1 1 1 1 T 1 x x x x x 1 1 1 1 1 1 1 1 1 1 x x
+x x x x x x x x x x x x x 1 x 1 x x x x x x x 1 1 1 1 1 1 1 1 x x x x
+x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x

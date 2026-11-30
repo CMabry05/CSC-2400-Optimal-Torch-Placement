@@ -1,0 +1,30 @@
+Best Algorithm: Genetic
+Torches: 12
+Runtime: 9.112084400141612
+Operations: 10100
+Cave Visual:
+x x x x x x x x x x x x x x x x x x x x x x x x x x x
+x 1 1 1 1 1 1 1 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x 1 1 1 T 1 1 1 1 1 T x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 x x 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 T 1 1 1 1 1 1 1 1 1 x x x x 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x 1 1 1 1 x x x 1 1 x
+x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x 1 1 1 x x x x x 1 x
+x 1 x x x 1 1 1 1 1 1 T 1 1 1 1 1 1 1 1 x x x x x x x
+x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x x
+x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 T 1 1 x x x x x x
+x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 x x x x x x
+x x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 x x x x 1 x
+x x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 x x x x 1 1 x
+x x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 x x x 1 1 1 x
+x x x x x x x x x 1 1 1 1 T 1 1 1 1 1 1 1 x 1 1 1 T x
+x x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x x x x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 x x x x x 1 1 1 1 1 1 1 1 1 1 T 1 1 1 1 x
+x 1 1 1 1 1 1 x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 T 1 x
+x 1 1 1 1 1 1 x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 T 1 1 x x x x x x x 1 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 1 x x x 1 1 1 1 T 1 1 1 1 1 1 1 1 1 1 1 x
+x 1 1 1 1 1 1 1 x 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 x
+x x x x x x x x x x x x x x x x x x x x x x x x x x x
