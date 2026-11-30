@@ -1,0 +1,148 @@
+Use this in the terminal to run program: 
+python Driver.py tests/test_inputs/small_cave1.txt
+
+Example Output:
+Welcome to Optimal Torch Placement!
+
+1. Brute Force Algoritm
+2. Greedy Algorithm
+3. Genetic Algorithm
+4. Compare Algorithms
+5. Quit
+
+Please choose an option: 1
+
+
+Torches: 2
+Runtime: 0.0063495999202132225
+Operations: 2161
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 T 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 T 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+
+1. Brute Force Algoritm
+2. Greedy Algorithm
+3. Genetic Algorithm
+4. Compare Algorithms
+5. Quit
+
+Please choose an option: 2
+
+
+Torches: 3
+Runtime: 0.007262399885803461
+Operations: 330
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 T 1 1 T 1 1 1 T 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+
+1. Brute Force Algoritm
+2. Greedy Algorithm
+3. Genetic Algorithm
+4. Compare Algorithms
+5. Quit
+
+Please choose an option: 3
+
+
+Torches: 2
+Runtime: 1.0226202001795173
+Operations: 10100
+Fitness Score of Best Solution: 2
+Generation History:
+3
+3
+3
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 T 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 T 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+
+1. Brute Force Algoritm
+2. Greedy Algorithm
+3. Genetic Algorithm
+4. Compare Algorithms
+5. Quit
+
+Please choose an option: 4
+
+
+Best Algorithm: Brute Force
+Torches: 2
+Runtime: 0.006585099967196584
+Operations: 2161
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 T 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 T 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+
+1. Brute Force Algoritm
+2. Greedy Algorithm
+3. Genetic Algorithm
+4. Compare Algorithms
+5. Quit
+
+Please choose an option: 5
+
+Goodbye!
