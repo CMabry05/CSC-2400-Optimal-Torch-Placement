@@ -1,0 +1,11 @@
+Best Algorithm: Brute Force
+Torches: 2
+Runtime: 0.005042100005084649
+Operations: 2161
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 T 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 T 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1

@@ -1,0 +1,11 @@
+Best Algorithm: Greedy
+Torches: 3
+Runtime: 0.0029478999931598082
+Operations: 250
+Cave Visual:
+1 1 1 1 1 1 1 1 1 1 1 1
+1 1 1 T 1 1 1 1 1 1 1 1
+1 1 1 1 x x x x 1 1 1 1
+1 1 1 1 x 1 1 x 1 1 1 1
+1 1 1 1 x 1 1 x 1 1 1 1
+1 1 1 1 1 1 T 1 1 1 T 1
