@@ -45,7 +45,9 @@ _Explain the algorithm. What algorithm did you choose for the third choice, and 
 ### Building and Running
 
 VSC Terminal:
-* py Driver.py test1.txt 
+* py Driver.py tests/test1.txt 
+* py Driver.py tests/test2.txt 
+* py Driver.py tests/test3.txt 
 
 ### Example Input and Output
 

@@ -155,6 +155,7 @@ def main():
                 counts = []
                 operations_list = []
                 matrices = []
+                runtimes = []
 
                 # Calls brute force function, sets values
                 start = time.perf_counter() 
@@ -164,6 +165,7 @@ def main():
                 counts.append(len(torches))
                 operations_list.append(operations)
                 matrices.append(place_torches(grid, torches))
+                runtimes.append(runtime)
 
                 # Calls genetic function, sets values 
                 start = time.perf_counter() 
@@ -171,6 +173,7 @@ def main():
                 gen_runtime = time.perf_counter() - start
                 gen_count = len(gen_torches)
                 gen_matrix = place_torches(grid, gen_torches)
+                runtimes.append(gen_runtime)
 
                 if not any('0' in row for row in gen_matrix): # Filters not fully lit solutions 
                     names.append("Genetic")
@@ -186,6 +189,7 @@ def main():
                 counts.append(len(greedy_torches))
                 operations_list.append(greedy_operations)
                 matrices.append(place_torches(grid, greedy_torches))
+                runtimes.append(greedy_runtime)
 
                 # Display the best
                 best = compare_function(counts, operations_list) 
@@ -194,6 +198,7 @@ def main():
                 print("\n")
                 print("Best Algorithm:", names[best])
                 print("Torches:", counts[best])
+                print("Runtime:", runtimes[best])
                 print("Operations:", operations_list[best])
                 print("Cave Visual:")
                 for row in matrices[best]:
