@@ -40,7 +40,8 @@ The genetic algorithm creates a given number of initial matricies, then merges a
 
 #### Greedy Algorithm
 
-_Explain the algorithm. What algorithm did you choose for the third choice, and how does it work in your problem?_
+_Explain the algorithm. What algorithm did you choose for the third choice, and how does it work in your problem?_\
+We chose a greedy algorithm as the third algorithm in this problem. A greedy algorithim creates a solution by making locally optimal solutions at each step of the algorithm. Greedy algorithms do not always get the optimal solution in exchange for have a low runtime. For this problem, the greedy algorithm finds a close to optimal solution by choosing the most valuable/optimal placement for a torch and then finding the next most optimal placement after placing the previous. Since we are trying to find the minimum number of torches for an area, a greedy algorithm might not be the best approach to find an optimal solution. Although if you are trying to light a large area before night to prevent monsters from spawning, the greedy algorithm might just be your best choice.
 
 ### Building and Running
 
