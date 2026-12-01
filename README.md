@@ -64,16 +64,16 @@ Input: small_cave2.txt
 
 Output (specifically after selecting compare):
 
-Best Algorithm: Greedy
-Torches: 3
-Runtime: 0.0011835999321192503
-Operations: 250
-Cave Visual:
-1 1 1 1 1 1 1 1 1 1 1 1
-1 1 1 T 1 1 1 1 1 1 1 1
-1 1 1 1 x x x x 1 1 1 1
-1 1 1 1 x 1 1 x 1 1 1 1
-1 1 1 1 x 1 1 x 1 1 1 1
+Best Algorithm: Greedy\
+Torches: 3\
+Runtime: 0.0011835999321192503\
+Operations: 250\
+Cave Visual:\
+1 1 1 1 1 1 1 1 1 1 1 1\
+1 1 1 T 1 1 1 1 1 1 1 1\
+1 1 1 1 x x x x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
+1 1 1 1 x 1 1 x 1 1 1 1\
 1 1 1 1 1 1 T 1 1 1 T 1
 
 ### Testing
